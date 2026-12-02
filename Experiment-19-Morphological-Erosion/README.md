@@ -1,0 +1,1 @@
+# Experiment 19: Morphological Erosion\n\n**Aim:** Perform morphological erosion.\n\nRun from this folder:\n\n```bash\npy main.py\n```\n\nSelect the required image/video when the file dialog opens. Press `q` to stop video experiments where indicated; press any key to close image windows.\n

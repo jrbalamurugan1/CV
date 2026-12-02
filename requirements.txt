@@ -1,0 +1,1 @@
+opencv-python\nnumpy\nmatplotlib\npytesseract  # only for Experiment 40; requires separate Tesseract OCR installation\n
